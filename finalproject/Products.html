@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGSWAY-Products</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href=Styles/product.css>
+
+</head>
+
+<body>
+
+    <div class="grid-container">
+        <!--Hader-->
+        <header class="header">
+            <div class="menu-icon" onclick="openSidebar()">
+                <span class="material-icons-outlined">menu</span>
+            </div>
+
+            <div class="header-left">
+                <div class="search-box">
+                    <span class="material-icons-outlined">search</span>
+
+                    <input type="text" placeholder="Search products,suppliers...">
+                </div>
+            </div>
+        </header>
+        <aside id="sidebar">
+            <div class="sidebar-title">
+                <div class="sidebar-brand"><span class="material-icons-outlined">shopping_cart</span> WINGSWAY ERP</div>
+                <span class="material-icons-outlined" onclick="closeSidebar()">close</span>
+            </div>
+            <ul class="sidebar-list">
+                <li class="sidebar-list-item">
+
+                    <span class="material-icons-outlined">dashboard</span><a href="index.html">Dashboard</a>
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">inventory_2</span><a href="Products.html">Products</a>
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">category</span><a href="Categories.html">Categories</a>
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">support_agent</span> Users
+                </li>
+
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">handshake</span>Suppliers
+                </li>
+
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">list_alt</span><a href="Orders.html">Purchase Orders</a>
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">report</span> Reports
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">settings</span> Settings
+                </li>
+            </ul>
+        </aside>
+        <main class="main-container">
+
+            <!-- Page Title -->
+            <div class="container-fluid py-4">
+
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                        <h1>PRODUCTS</h1>
+
+                    </div>
+
+                    <button class="btn btn-success">
+                        <span class="material-icons-outlined align-middle">add</span>
+                        Add Product
+                    </button>
+                </div>
+
+                <!-- Product Cards -->
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+
+
+                    <div class="col">
+                        <div class="card product-card h-100">
+
+                            <div class="card-body">
+                                <h5 class="card-title">Packing Cubes</h5>
+                                <img src="IMAGES/Packing cubes.png" class="card-img-top product-image"
+                                    alt="Packing cubes">
+                                <p class="card-text">Product ID: WW001</p>
+                                <p class="card-text">Category: Packing Accessories</p>
+                                <p class="card-text">Price: €100.00</p>
+                                <p class="card-text">Quantity: 50</p>
+
+                                <span class="badge bg-success">In Stock</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card product-card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">Travel toiletry bags</h5>
+                                <img src="IMAGES/Travel toiletry bags.png" class="card-img-top product-image"
+                                    alt="Packing cubes">
+                                <p class="card-text">Product ID: WW001</p>
+                                <p class="card-text">Category: Packing Accessories</p>
+                                <p class="card-text">Price: €100.00</p>
+                                <p class="card-text">Quantity: 50</p>
+                                <span class="badge bg-success">In Stock</span>
+                            </div>
+
+                        </div>
+                    </div>
+
+            
+            <div class="col">
+                <div class="card product-card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Passport holders</h5>
+                        <img src="IMAGES/Passport holders.png" class="card-img-top product-image" alt="Passport holders">
+                        <p class="card-text">Product ID: WW001</p>
+                        <p class="card-text">Category: Packing Accessories</p>
+                        <p class="card-text">Price: €100.00</p>
+                        <p class="card-text">Quantity: 50</p>
+                        <span class="badge bg-success">In Stock</span>
+                    </div>
+
+                </div>
+            </div>
+<div class="col">
+                <div class="card product-card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Travel neck pillows</h5>
+                        <img src="IMAGES/Travel neck pillows.png" class="card-img-top product-image" alt="Travel neck pillows">
+                        <p class="card-text">Product ID: WW001</p>
+                        <p class="card-text">Category: Packing Accessories</p>
+                        <p class="card-text">Price: €100.00</p>
+                        <p class="card-text">Quantity: 50</p>
+                        <span class="badge bg-success">In Stock</span>
+    </div>
+    </div>
+</div>
+    <div class="col">
+                <div class="card product-card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Travel luggage</h5>
+                        <img src="IMAGES/Travel luggage.png" class="card-img-top product-image" alt="Travel luggage">
+                        <p class="card-text">Product ID: WW001</p>
+                        <p class="card-text">Category: Packing Accessories</p>
+                        <p class="card-text">Price: €100.00</p>
+                        <p class="card-text">Quantity: 50</p>
+                        <span class="badge bg-success">In Stock</span>
+                        
+    </div>
+    </div>
+    </div>
+        <div class="col">
+                        <div class="card product-card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">Universal adapters</h5>
+                                <img src="IMAGES/Universal adapters.png" class="card-img-top product-image"
+                                    alt="Universal adapters">
+                                <p class="card-text">Product ID: WW001</p>
+                                <p class="card-text">Category: Packing Accessories</p>
+                                <p class="card-text">Price: €100.00</p>
+                                <p class="card-text">Quantity: 50</p>
+                                <span class="badge bg-success">In Stock</span>
+                            </div>
+
+                        </div>
+                    </div>
+    </main>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src=Js/product.js></script>
+</body>
+
+</html>
