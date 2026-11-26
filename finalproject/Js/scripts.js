@@ -39,9 +39,10 @@ if (closeIcon) {
 
 /*Top 5 Products- Barchart*/
 
-const xValues = ["winter shoes", "Inspiration for decoration", "Joulukalenterit", "Joulukoti", "New Arrivals in Bags"];
-const yValues = [205, 400, 300, 454, 300];
-const barColors = ["white", "green", "blue", "orange", "brown"];
+const xValues = ["Travel luggage", "Packing cubes", "Luggage scales", "Packing cubesi", "Eye masks"];
+const yValues = [205, 400, 300, 454, 500];
+const barColors = ["blue", "darkgreen", "yellow", "gray", "purple"];
+
 
 const ctx = document.getElementById('TopProducts');
 

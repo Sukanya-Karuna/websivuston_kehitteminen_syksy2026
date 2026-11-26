@@ -34,6 +34,12 @@ background: linear-gradient(236deg, #0e1f86 0%, #081448 50%, #07135b 100%);
  box-shadow: 0px 10px 40px -5px rgba(0, 0, 0, 0.15);
 border-radius: 12px;
 }
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
 
 .menu-icon {
   display: none;
@@ -58,12 +64,13 @@ border-radius: 12px;
 }
 .notification {
     position: relative;
+    right: 10px;
     cursor: pointer;
 }
 
 .notification .badge {
     position: absolute;
-    top: -8px;
+    top: -7px;
     right: -8px;
     background: #ef4444;
     color: white;
@@ -74,11 +81,30 @@ border-radius: 12px;
 .mail {
     position: relative;
     cursor: pointer;
+    
 }
+.mail .badge {
+    position: absolute;
+    top: -7px;
+    right: -8px;
+    background: #ef4444;
+    color: white;
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 50%;}
 .profile {
     position: relative;
     cursor: pointer;
 }
+.profile .badge {
+    position: absolute;
+    top: -7px;
+    right: -8px;
+    background: #ef4444;
+    color: white;
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 50%;}
 
 /* Sidebar */
 #sidebar {
@@ -231,7 +257,5 @@ display: inline;
 }
 a {
     text-decoration: none;
-}
-.sidebar-list-item a:visited {
     color: white;
 }

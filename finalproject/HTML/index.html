@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> WINGSWAY| Inventory ERP</title>
     <!--CSS-->
-    <link rel="stylesheet" href=Styles/styles.css>
+    <link rel="stylesheet" href="../Styles/styles.css">
     <!--font-->
     <link
         href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
@@ -16,7 +16,7 @@
 </head>
 
 <body>
-    
+
 
     <div class="grid-container">
         <!--Hader-->
@@ -26,23 +26,21 @@
             </div>
 
             <div class="header-left">
-                 <div class="search-box">
-        <span class="material-icons-outlined">search</span>
+                <div class="search-box">
+                    <span class="material-icons-outlined">search</span>
 
-        <input 
-            type="text" 
-            placeholder="Search products,suppliers..."
-        >
-    </div>
+                    <input type="text" placeholder="Search products,suppliers...">
+                </div>
             </div>
             <div class="header-right">
-                 <div class="notification">
-                    <span class="material-icons-outlined">notifications</span> <span class="badge">5</span>
-            <div class="mail">
-                <span class="material-icons-outlined">mail</span></div>
-                <div class="profile">
-                <span class="material-icons-outlined">account_circle</span></div>
-            </div>
+                <div class="notification">
+                    <span class="material-icons-outlined">notifications</span> <span class="badge">5</span></div>
+                    <div class="mail">
+                        <span class="material-icons-outlined">mail</span><span class="badge">15</span></div>
+                        <div class="profile">
+                            <span class="material-icons-outlined">account_circle</span><span class="badge">2</span>
+                        </div>
+                    </div>
         </header>
         <aside id="sidebar">
             <div class="sidebar-title">
@@ -51,10 +49,10 @@
             </div>
             <ul class="sidebar-list">
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">dashboard</span> <a href="index.html">Dashboard</a>
+                    <span class="material-icons-outlined">dashboard</span> <a href="../HTML/index.html">Dashboard</a>
                 </li>
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">inventory_2</span> <a href="Products.html">Products</a>
+                    <span class="material-icons-outlined">inventory_2</span> <a href="../HTML/Products.html">Products</a>
                 </li>
                 <li class="sidebar-list-item">
                     <span class="material-icons-outlined">category</span> Categories
@@ -62,14 +60,14 @@
                 <li class="sidebar-list-item">
                     <span class="material-icons-outlined">support_agent</span> Customers
                 </li>
-               
+
                 <li class="sidebar-list-item">
                     <span class="material-icons-outlined">handshake</span>Suppliers
                 </li>
-                 <li class="sidebar-list-item">
-                   <span class="material-icons-outlined">list_alt</span>Purchase Orders
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">list_alt</span>Purchase Orders
                 </li>
-              
+
                 <li class="sidebar-list-item">
                     <span class="material-icons-outlined">settings</span> Settings
                 </li>
@@ -89,7 +87,7 @@
                         <h3>Total Products</h3>
                         <span class="material-icons-outlined">inventory_2</span>
                     </div>
-                    <h1>13500</h1>
+                    <h1>15</h1>
                 </div>
                 <div class="card">
                     <div class="card-inner">
@@ -115,13 +113,13 @@
             </div>
 
             <!--charts-->
-          
+
 
             <div class="charts">
 
                 <div class="charts-card">
                     <h2 class="chart-title">Top 5 Products</h2>
-                      <canvas id="TopProducts" style="width:100%;max-width:700px"></canvas>
+                    <canvas id="TopProducts" style="width:100%;max-width:700px"></canvas>
                 </div>
 
                 <div class="charts-card">
@@ -130,7 +128,7 @@
                 </div>
                 <div class="charts-card">
                     <h2 class="chart-title">Expiring Products</h2>
-                  <canvas id="expirytable" style="width:100%;max-width:600px"></canvas>
+                    <canvas id="expirytable" style="width:100%;max-width:600px"></canvas>
                 </div>
                 <div class="charts-card">
                     <h2 class="movement-table"> Recent Stock Movements</h2>
@@ -144,9 +142,9 @@
     </div>
     <!--SCRIPTS-->
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1"></script>
-   
+
     <!--JS-->
-    <script src=Js/scripts.js></script>
+    <script src="../Js/scripts.js"></script>
 
 </body>
 
