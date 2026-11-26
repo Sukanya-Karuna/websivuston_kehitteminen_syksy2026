@@ -207,7 +207,7 @@ display: none;
 
 }
 .charts-card {
-  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  background: rgb(48, 35, 78);
   margin-bottom: 20px;
   padding: 20px;
   box-sizing: border-box;

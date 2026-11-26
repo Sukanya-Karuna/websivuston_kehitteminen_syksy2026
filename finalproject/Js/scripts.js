@@ -74,9 +74,9 @@ new Chart(ctx, {
 
 /*Purchase and Sales Order- LINE*/
 
-const PurchaseOrders = ["suitcase L","Loptops","Women blazer","children winter boot","winter jacket","Tablets","joystick","Dishwasher","Christmas tree","heated blanket","Milk 1L"];
+const PurchaseOrders = [,"Travel luggage", "Packing cubes", "Luggage scales", "Packing cubesi", "Eye masks"];
 const PurchaseOrderamount = [700,500,800,199,987,549,580,251,214,1400,795];
-const salesOrders = ["suitcase L","Loptops","Women blazer","children winter boot","winter jacket","Tablets","joystick","Dishwasher","Christmas tree","heated blanket","Milk 1L"];
+const salesOrders = ["Travel luggage", "Packing cubes", "Luggage scales", "Packing cubesi", "Eye masks"];
 const salesOrderamount = [100,500,80,19,987,549,50,251,21,1050,79];
 
 const ctx2 = document.getElementById('PurchaseandSalesOrder');
@@ -115,37 +115,5 @@ new Chart(ctx2, {
   }
 });
 
-/*pie*/
 
-const ExpiringProducts = ["Milk 1L", "Meet", "Fish", "Cheese", "Juise"];
-const ExpiringProductsQTY = [55, 49, 44, 24, 15];
-const expiryColors = [
-  "#8f0788",
-  "#00aba9",
-  "#2b5797",
-  "#e8c3b9",
-  "#1e7145"
-];
 
-const ctx3 = document.getElementById('expirytable');
-
-new Chart(ctx3, {
-  type: "pie",
-  data: {
-    labels: ExpiringProducts,
-    datasets: [{
-      backgroundColor: expiryColors,
-      data: ExpiringProductsQTY
-    }]
-  },
-  options: {
-    plugins: {
-      legend: {display:true},
-      title: {
-        display: true,
-        color: "blue",
-        font: {size:16}
-      }
-    }
-  }
-});
