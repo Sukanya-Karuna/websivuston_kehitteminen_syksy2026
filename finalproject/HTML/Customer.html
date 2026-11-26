@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="widtd=device-widtd, initial-scale=1.0">
+    <title>WINGSWAY-Products</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/Customer.css">
+
+</head>
+
+<body>
+
+    <div class="grid-container">
+        <!--Hader-->
+        <header class="header">
+            <div class="menu-icon" onclick="openSidebar()">
+                <span class="material-icons-outlined">menu</span>
+            </div>
+
+            <div class="header-left">
+                <div class="search-box">
+                    <span class="material-icons-outlined">search</span>
+
+                    <input type="text" placeholder="Search products">
+                </div>
+            </div>
+        </header>
+        <aside id="sidebar">
+            <div class="sidebar-title">
+                <div class="sidebar-brand"><span class="material-icons-outlined">shopping_cart</span> WINGSWAY ERP</div>
+                <span class="material-icons-outlined" onclick="closeSidebar()">close</span>
+            </div>
+            <ul class="sidebar-list">
+                <li class="sidebar-list-item">
+
+                    <span class="material-icons-outlined">dashboard</span><a href="../HTML/index.html">Dashboard</a>
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">inventory_2</span><a href="../HTML/Products.html">Products</a>
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">category</span><a href="../HTML/Customer.html">Customer</a>
+                </li>
+
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">handshake</span>Suppliers
+                </li>
+
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">list_alt</span><a href="../HTML/Orders.html">Purchase
+                        Orders</a>
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">report</span> Reports
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">settings</span> Settings
+                </li>
+            </ul>
+        </aside>
+        <main class="main-container">
+
+            <!-- Page Title -->
+            <div class="container-fluid py-4">
+
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                        <h1>CUSTOMERS</h1>
+
+                    </div>
+
+                    <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#addCustomerModal">
+                        <span class="material-icons-outlined">add</span>
+                        Add Customer
+                    </button>
+                </div>
+
+                <!-- Customer Cards -->
+
+                <div class="col">
+
+                    <div class="main-title">
+
+
+                    </div>
+
+                    <div class="main-cards">
+                        <div class="card">
+                            <div class="card-inner">
+                                <h3>Total Customers</h3>
+
+                            </div>
+                            <h1>3000</h1>
+                        </div>
+                        <div class="card">
+                            <div class="card-inner">
+                                <h3>Active Customers</h3>
+
+                            </div>
+                            <h1>1500</h1>
+                        </div>
+                        <div class="card">
+                            <div class="card-inner">
+                                <h3>New Customers</h3>
+
+                            </div>
+                            <h1>500</h1>
+                        </div>
+                        <div class="card">
+                            <div class="card-inner">
+                                <h3>Inactive Customers</h3>
+
+                            </div>
+                            <h1>1000</h1>
+                        </div>
+                    </div>
+                    <!--TABLE-->
+
+                    <h5>Customer Details</h5>
+
+                    <table>
+                        <tr>
+                            <th>Customer ID</th>
+                            <th>Customer</th>
+                            <th>Type</th>
+                            <th>Status</th>
+                        </tr>
+
+                        <tr>
+                            <td>WW001</td>
+                            <td>Baki Jace OY</td>
+                            <td>Business</td>
+                            <td>Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>WW002</td>
+                            <td>Carlena Williams</td>
+                            <td>Business</td>
+                            <td>Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>WW003</td>
+                            <td>Becky Anderson</td>
+                            <td>Individual</td>
+                            <td>Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>WW004</td>
+                            <td>Aisha Ali</td>
+                            <td>Business</td>
+                            <td>Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>WW005</td>
+                            <td>Linda Baki OY</td>
+                            <td>Business</td>
+                            <td>Active</td>
+                        </tr>
+                    </table>
+
+                    <!--FORM-->
+                    <!-- Add New Customer-->
+                    <div class="modal fade" id="addCustomerModal" tabindex="-1">
+                        <div class="modal-dialog modal-lg modal-dialog-centered">
+                            <div class="modal-content">
+
+                                <!-- Modal Header -->
+                                <div class="modal-header">
+                                    <h5 class="modal-title">Add New Customer</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                </div>
+
+                                <!-- Modal Body -->
+                                <div class="modal-body">
+
+                                    <form id="customerForm">
+
+                                        <div class="row">
+
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Customer ID</label>
+                                                <input type="text" id="customerId" class="form-control"
+                                                    placeholder="WW006" required>
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Customer Type</label>
+                                                <select id="customerType" class="form-select" required>
+                                                    <option value="">Select Type</option>
+                                                    <option value="Business">Business</option>
+                                                    <option value="Individual">Individual</option>
+                                                </select>
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">First Name</label>
+                                                <input type="text" id="firstName" class="form-control"
+                                                    placeholder="First Name" required>
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Last Name</label>
+                                                <input type="text" id="lastName" class="form-control"
+                                                    placeholder="Last Name" required>
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Company Name</label>
+                                                <input type="text" id="companyName" class="form-control"
+                                                    placeholder="Company Name">
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Email Address</label>
+                                                <input type="email" id="customerEmail" class="form-control"
+                                                    placeholder="example@email.com">
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Phone Number</label>
+                                                <input type="tel" id="customerPhone" class="form-control"
+                                                    placeholder="Phone Number">
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Country</label>
+                                                <input type="text" id="customerCountry" class="form-control"
+                                                    placeholder="Country">
+                                            </div>
+
+                                            <div class="col-md-12 mb-3">
+                                                <label class="form-label">Address</label>
+                                                <textarea id="customerAddress" class="form-control" rows="2"
+                                                    placeholder="Enter address"></textarea>
+                                            </div>
+
+                                            <div class="col-md-6 mb-3">
+                                                <label class="form-label">Status</label>
+                                                <select id="customerStatus" class="form-select">
+                                                    <option value="Active">Active</option>
+                                                    <option value="Inactive">Inactive</option>
+                                                </select>
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Modal Footer -->
+                                        <div class="modal-footer">
+                                            <button type="button" class="btn btn-secondary"
+                                                data-bs-dismiss="modal">Cancel</button>
+
+                                            <button type="submit" class="btn btn-success">
+                                                Save Customer
+                                            </button>
+                                        </div>
+
+                                    </form>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </section>
+
+                </div>
+        </main>
+        <!-- Bootstrap JavaScript -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src=Js/product.js></script>
+</body>
+
+</html>
