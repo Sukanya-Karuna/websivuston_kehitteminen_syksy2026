@@ -6,8 +6,9 @@ body {
     margin: 0;
     padding: 0;
     background:
-        linear-gradient(rgba(7, 19, 91, 0.88),
-            rgba(7, 19, 91, 0.88)),
+       linear-gradient(rgb(40, 163, 245),
+            rgba(201, 223, 4, 0.25),
+            rgba(6, 26, 64, 0.7)),
         url("../IMAGES/flight.png");
 
     background-size: cover;
@@ -187,7 +188,7 @@ body {
 
 .main-cards>.card:first-child {
     background: linear-gradient(135deg,
-            #9ec809 0%,
+            #7836f3 0%,
             #d6eef8 100%);
 
  
@@ -359,11 +360,12 @@ img {
     position: relative;
 
     background: linear-gradient(135deg,
-            #021f4d 0%,
-            #cea903 50%,
-            #012930 100%);
+            #021f4d7e 0%,
+            #037dce 50%,
+            #010c0e 100%);
 
     width: 100%;
+  
     max-width: 1000px;
 
     margin: 0 auto;

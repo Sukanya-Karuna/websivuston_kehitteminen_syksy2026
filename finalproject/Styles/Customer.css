@@ -29,9 +29,7 @@ body {
     line-height: 1;
 }
 
-/* =====================================
-   MAIN GRID
-===================================== */
+/* MAIN GRID */
 
 .grid-container {
     display: grid;
@@ -44,15 +42,13 @@ body {
     width: 100%;
 }
 
-/* =====================================
-   HEADER
-===================================== */
+/* HEADER */
 
 .header {
     grid-area: header;
     min-width: 0;
     width: 100%;
-    min-height: 70px;
+    min-height: 50px;
     padding: 0 30px;
 
     display: flex;
@@ -85,9 +81,7 @@ body {
 }
 
 
-/* =====================================
-   MAIN CONTENT
-===================================== */
+/*  MAIN CONTENT */
 
 .main-container {
     grid-area: main;
@@ -111,9 +105,7 @@ body {
     justify-content: space-between;
 }
 
-/* =====================================
-   CUSTOMER CARDS
-===================================== */
+/*   CUSTOMER CARDS */
 
 .main-cards {
     display: grid;
@@ -180,9 +172,7 @@ body {
     font-weight: 700;
 }
 
-/* =====================================
-   CUSTOMER TABLE
-===================================== */
+/*    CUSTOMER TABLE */
 
 .table-container {
     width: 100%;
@@ -249,9 +239,7 @@ body {
 }
 
 
-/* =====================================
-   ADD CUSTOMER FORM
-===================================== */
+/* ADD CUSTOMER FORM */
 
 #addcustomer {
     margin-top: 35px;
@@ -340,9 +328,7 @@ body {
     outline-offset: 3px;
 }
 
-/* =====================================
-   TABLET
-===================================== */
+/*TABLET */
 
 @media (max-width: 1200px) {
     .main-cards {
@@ -392,9 +378,7 @@ body {
     }
 }
 
-/* =====================================
-   MOBILE
-===================================== */
+/* MOBILE*/
 
 @media (max-width: 600px) {
     .header {
