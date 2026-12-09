@@ -89,7 +89,7 @@ body {
 
     width: 100%;
     min-width: 0;
-    padding: 20px;
+    padding: auto;
 
     overflow-x: hidden;
 }
@@ -244,6 +244,8 @@ body {
 #addcustomer {
     margin-top: 35px;
     padding: 25px;
+
+    background: rgba(255, 255, 255, 0.85);
     border-radius: 12px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
 }
