@@ -3,13 +3,13 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="widtd=device-widtd, initial-scale=1.0">
-    <title>WINGSWAY-Products</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGSWAY ERP - Customers</title>
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
     <link rel="stylesheet" href="../Styles/Customer.css">
-
+<link rel="stylesheet" href="../Styles/sidebar.css">
 </head>
 
 <body>
@@ -22,10 +22,9 @@
             </div>
 
             <div class="header-left">
-                <div class="search-box">
-                    <span class="material-icons-outlined">search</span>
+                <div>
+                    <h1>CUSTOMERS</h1>
 
-                    <input type="text" placeholder="Search products">
                 </div>
             </div>
         </header>
@@ -43,22 +42,21 @@
                     <span class="material-icons-outlined">inventory_2</span><a href="../HTML/Products.html">Products</a>
                 </li>
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">category</span><a href="../HTML/Customer.html">Customer</a>
+                    <span class="material-icons-outlined">groups</span><a href="../HTML/Customer.html">Customers</a>
                 </li>
 
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">handshake</span>Suppliers
+                    <span class="material-icons-outlined">handshake</span><a href="../HTML/Suppliers.html">Suppliers</a>
                 </li>
 
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">list_alt</span><a href="../HTML/Orders.html">Purchase
-                        Orders</a>
+                    <span class="material-icons-outlined">shopping_cart</span><a
+                        href="../HTML/Purchase-Management.html">Purchase
+                        Management</a>
                 </li>
+
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">report</span> Reports
-                </li>
-                <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">settings</span> Settings
+                    <span class="material-icons-outlined">settings</span><a href="../HTML/Settings.html">Settings</a>
                 </li>
             </ul>
         </aside>
@@ -67,15 +65,13 @@
             <!-- Page Title -->
             <div class="container-fluid py-4">
 
-                <div class="d-flex justify-content-between align-items-center mb-4">
-                    <div>
-                        <h1>CUSTOMERS</h1>
+                <div class="d-flex justify-content-end align-items-center mb-4">
 
 
-                    <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#addCustomerModal">
+                    <a href="#addcustomer" class="btn btn-success">
                         <span class="material-icons-outlined">add</span>
                         Add Customer
-                    </button>
+                    </a>
                 </div>
 
                 <!-- Customer Cards -->
@@ -93,186 +89,707 @@
                                 <h3>Total Customers</h3>
 
                             </div>
-                            <h1>3000</h1>
+                            <h5>100</h5>
                         </div>
                         <div class="card">
                             <div class="card-inner">
                                 <h3>Active Customers</h3>
 
                             </div>
-                            <h1>1500</h1>
+                            <h5>97</h5>
                         </div>
                         <div class="card">
                             <div class="card-inner">
                                 <h3>New Customers</h3>
 
                             </div>
-                            <h1>500</h1>
+                            <h5>10</h5>
                         </div>
                         <div class="card">
                             <div class="card-inner">
                                 <h3>Inactive Customers</h3>
 
                             </div>
-                            <h1>1000</h1>
+                            <h5>3</h5>
                         </div>
                     </div>
+                    <br>
+                    <br>
                     <!--TABLE-->
-
-                    <h5>Customer Details</h5>
-
-                    <table>
-                        <tr>
-                            <th>Customer ID</th>
-                            <th>Customer</th>
-                            <th>Type</th>
-                            <th>Status</th>
-                        </tr>
-
-                        <tr>
-                            <td>WW001</td>
-                            <td>Baki Jace OY</td>
-                            <td>Business</td>
-                            <td>Active</td>
-                        </tr>
-
-                        <tr>
-                            <td>WW002</td>
-                            <td>Carlena Williams</td>
-                            <td>Business</td>
-                            <td>Active</td>
-                        </tr>
-
-                        <tr>
-                            <td>WW003</td>
-                            <td>Becky Anderson</td>
-                            <td>Individual</td>
-                            <td>Active</td>
-                        </tr>
-
-                        <tr>
-                            <td>WW004</td>
-                            <td>Aisha Ali</td>
-                            <td>Business</td>
-                            <td>Active</td>
-                        </tr>
-
-                        <tr>
-                            <td>WW005</td>
-                            <td>Linda Baki OY</td>
-                            <td>Business</td>
-                            <td>Active</td>
-                        </tr>
-                    </table>
-
-                    <!--FORM-->
-                    <!-- Add New Customer-->
-                    <div class="modal fade" id="addCustomerModal" tabindex="-1">
-                        <div class="modal-dialog modal-lg modal-dialog-centered">
-                            <div class="modal-content">
-
-                                <!-- Modal Header -->
-                                <div class="modal-header">
-                                    <h5 class="modal-title">Add New Customer</h5>
-                                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-                                </div>
-
-                                <!-- Modal Body -->
-                                <div class="modal-body">
-
-                                    <form id="customerForm">
-
-                                        <div class="row">
-
-                                            <div class="col-md-6 mb-3">
-                                                <label class="form-label">Customer ID</label>
-                                                <input type="text" id="customerId" class="form-control"
-                                                    placeholder="WW006" required>
-                                            </div>
-
-                                            <div class="col-md-6 mb-3">
-                                                <label class="form-label">Customer Type</label>
-                                                <select id="customerType" class="form-select" required>
-                                                    <option value="">Select Type</option>
-                                                    <option value="Business">Business</option>
-                                                    <option value="Individual">Individual</option>
-                                                </select>
-                                            </div>
-
-                                            <div class="col-md-6 mb-3">
-                                                <label class="form-label">First Name</label>
-                                                <input type="text" id="firstName" class="form-control"
-                                                    placeholder="First Name" required>
-                                            </div>
-
-                                            <div class="col-md-6 mb-3">
-                                                <label class="form-label">Last Name</label>
-                                                <input type="text" id="lastName" class="form-control"
-                                                    placeholder="Last Name" required>
-                                            </div>
-
-                                            <div class="col-md-6 mb-3">
-                                                <label class="form-label">Company Name</label>
-                                                <input type="text" id="companyName" class="form-control"
-                                                    placeholder="Company Name">
-                                            </div>
-
-                                            <div class="col-md-6 mb-3">
-                                                <label class="form-label">Email Address</label>
-                                                <input type="email" id="customerEmail" class="form-control"
-                                                    placeholder="example@email.com">
-                                            </div>
-
-                                            <div class="col-md-6 mb-3">
-                                                <label class="form-label">Phone Number</label>
-                                                <input type="tel" id="customerPhone" class="form-control"
-                                                    placeholder="Phone Number">
-                                            </div>
-
-                                            <div class="col-md-6 mb-3">
-                                                <label class="form-label">Country</label>
-                                                <input type="text" id="customerCountry" class="form-control"
-                                                    placeholder="Country">
-                                            </div>
-
-                                            <div class="col-md-12 mb-3">
-                                                <label class="form-label">Address</label>
-                                                <textarea id="customerAddress" class="form-control" rows="2"
-                                                    placeholder="Enter address"></textarea>
-                                            </div>
-
-                                            <div class="col-md-6 mb-3">
-                                                <label class="form-label">Status</label>
-                                                <select id="customerStatus" class="form-select">
-                                                    <option value="Active">Active</option>
-                                                    <option value="Inactive">Inactive</option>
-                                                </select>
-                                            </div>
-
-                                        </div>
-
-                                        <!-- Modal Footer -->
-                                        <div class="modal-footer">
-                                            <button type="button" class="btn btn-secondary"
-                                                data-bs-dismiss="modal">Cancel</button>
-
-                                            <button type="submit" class="btn btn-success">
-                                                Save Customer
-                                            </button>
-                                        </div>
-
-                                    </form>
-
-                                </div>
-                            </div>
-                        </div>
+                    <div class="table-container">
+                        <h3>Customer Details</h3>
                     </div>
-                    </section>
+                    <div class="table-responsive">
 
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Customer ID</th>
+                                    <th>Customer Name</th>
+                                    <th>Customer Type</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                            
+                            <tr>
+                                <td>WW001</td>
+                                <td>Baki Jace OY</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW002</td>
+                                <td>Carlena Williams</td>
+                                <td>Business</td> 
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW003</td>
+                                <td>Becky Anderson</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW004</td>
+                                <td>Aisha Ali</td>
+                                <td>Business</td>
+                                <td>Inactive</td>
+                            </tr>
+                            <tr>
+                                <td>WW005</td>
+                                <td>Linda Baki OY</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW006</td>
+                                <td>John Williams</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW007</td>
+                                <td>Sarah Johnson</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW008</td>
+                                <td>Michael Brown</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW009</td>
+                                <td>David Anderson</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW010</td>
+                                <td>Emma Wilson</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW011</td>
+                                <td>James Taylor</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW012</td>
+                                <td>Olivia Martin</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW013</td>
+                                <td>Daniel Thomas</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW014</td>
+                                <td>Sophia Moore</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW015</td>
+                                <td>William Jackson</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW016</td>
+                                <td>Isabella White</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW017</td>
+                                <td>Benjamin Harris</td>
+                                <td>Individual</td>
+                                <td>Inactive</td>
+                            </tr>
+                            <tr>
+                                <td>WW018</td>
+                                <td>Mia Clark</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW019</td>
+                                <td>Lucas Lewis</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW020</td>
+                                <td>Charlotte Robinson</td>
+                                <td>Business</td>
+                                <td>Inactive</td>
+                            </tr>
+                            <tr>
+                                <td>WW021</td>
+                                <td>Henry Walker</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW022</td>
+                                <td>Amelia Hall</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW023</td>
+                                <td>Alexander Young</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW024</td>
+                                <td>Harper Allen</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW025</td>
+                                <td>Jack King</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW026</td>
+                                <td>Evelyn Wright</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW027</td>
+                                <td>Logan Scott</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW028</td>
+                                <td>Abigail Green</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW029</td>
+                                <td>Samuel Baker</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW030</td>
+                                <td>Emily Adams</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW031</td>
+                                <td>Matthew Nelson</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW032</td>
+                                <td>Ella Carter</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW033</td>
+                                <td>Joseph Mitchell</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW034</td>
+                                <td>Grace Perez</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW035</td>
+                                <td>David Roberts</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW036</td>
+                                <td>Chloe Turner</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW037</td>
+                                <td>Andrew Phillips</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW038</td>
+                                <td>Lily Campbell</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW039</td>
+                                <td>Christopher Parker</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW040</td>
+                                <td>Victoria Evans</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW041</td>
+                                <td>Ryan Edwards</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW042</td>
+                                <td>Hannah Collins</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW043</td>
+                                <td>Nathan Stewart</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW044</td>
+                                <td>Aria Morris</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW045</td>
+                                <td>Jonathan Rogers</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW046</td>
+                                <td>Scarlett Reed</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW047</td>
+                                <td>Anthony Cook</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW048</td>
+                                <td>Zoey Morgan</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW049</td>
+                                <td>Charles Bell</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW050</td>
+                                <td>Nora Murphy</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW051</td>
+                                <td>Thomas Bailey</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW052</td>
+                                <td>Riley Rivera</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW053</td>
+                                <td>Joshua Cooper</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW054</td>
+                                <td>Layla Richardson</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW055</td>
+                                <td>Kevin Cox</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW056</td>
+                                <td>Stella Howard</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW057</td>
+                                <td>Brandon Ward</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW058</td>
+                                <td>Lucy Torres</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW059</td>
+                                <td>Justin Peterson</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW060</td>
+                                <td>Audrey Gray</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW061</td>
+                                <td>Peter Ramirez</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW062</td>
+                                <td>Violet James</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW063</td>
+                                <td>Eric Watson</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW064</td>
+                                <td>Penelope Brooks</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW065</td>
+                                <td>Brian Kelly</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW066</td>
+                                <td>Claire Sanders</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW067</td>
+                                <td>George Price</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW068</td>
+                                <td>Hazel Bennett</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW069</td>
+                                <td>Edward Wood</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW070</td>
+                                <td>Ellie Barnes</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW071</td>
+                                <td>Jason Ross</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW072</td>
+                                <td>Ruby Henderson</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW073</td>
+                                <td>Mark Coleman</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW074</td>
+                                <td>Vera Jenkins</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW075</td>
+                                <td>Paul Perry</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW076</td>
+                                <td>Anna Powell</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW077</td>
+                                <td>Steven Long</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW078</td>
+                                <td>Elena Patterson</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW079</td>
+                                <td>Patrick Hughes</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW080</td>
+                                <td>Naomi Flores</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW081</td>
+                                <td>Richard Washington</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW082</td>
+                                <td>Eva Butler</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW083</td>
+                                <td>Timothy Simmons</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW084</td>
+                                <td>Madison Foster</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW085</td>
+                                <td>Jeffrey Gonzales</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW086</td>
+                                <td>Alice Bryant</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW087</td>
+                                <td>Gregory Alexander</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW088</td>
+                                <td>Sarah Russell</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW089</td>
+                                <td>Raymond Griffin</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW090</td>
+                                <td>Julia Diaz</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW091</td>
+                                <td>Dennis Hayes</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW092</td>
+                                <td>Clara Myers</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW093</td>
+                                <td>Frank Ford</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW094</td>
+                                <td>Isla Hamilton</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW095</td>
+                                <td>Gary Graham</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW096</td>
+                                <td>Freya Sullivan</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW097</td>
+                                <td>Albert Wallace</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW098</td>
+                                <td>Maya Woods</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW099</td>
+                                <td>Keith West</td>
+                                <td>Individual</td>
+                                <td>Active</td>
+                            </tr>
+                            <tr>
+                                <td>WW100</td>
+                                <td>Ruby Jordan</td>
+                                <td>Business</td>
+                                <td>Active</td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <br>
+                    <br>
+                    <!--FORM-->
+
+                    <br>
+                    <br>
+                  <form action="#" method="post">
+
+    <div id="addcustomer">
+        <h2>Add New Customer</h2>
+    </div>
+
+    <label class="formtext" for="Customer-ID">Customer ID</label>
+    <input class="formbox" type="text" id="Customer-ID"
+        name="Customer-ID" required>
+
+    <label class="formtext" for="First-Name">First Name</label>
+    <input class="formbox" type="text" id="First-Name"
+        name="First-Name" required>
+
+    <label class="formtext" for="Last-Name">Last Name</label>
+    <input class="formbox" type="text" id="Last-Name"
+        name="Last-Name" required>
+
+    <label class="formtext" for="Customer-Type">Type</label>
+    <select class="formbox" id="Customer-Type"
+        name="Customer-Type" required>
+        <option value="">Select customer type</option>
+        <option value="Business">Business</option>
+        <option value="Individual">Individual</option>
+    </select>
+
+    <label class="formtext" for="Customer-Status">Status</label>
+    <select class="formbox" id="Customer-Status"
+        name="Customer-Status" required>
+        <option value="">Select Customer Status</option>
+        <option value="Active">Active</option>
+        <option value="Inactive">Inactive</option>
+    </select>
+
+    <label class="formtext" for="Email">Email</label>
+    <input class="formbox" type="email" id="Email"
+        name="Email" required>
+
+    <input class="formAdd" type="submit" value="Add">
+
+</form>
+            </div>
+            </div>
         </main>
-        <!-- Bootstrap JavaScript -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-        <script src=Js/product.js></script>
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../Js/customer.js"></script>
 </body>
 
 </html>

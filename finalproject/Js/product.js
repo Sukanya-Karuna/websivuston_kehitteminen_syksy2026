@@ -35,3 +35,5 @@ if (menuIcon) {
 if (closeIcon) {
     closeIcon.addEventListener("click", closeSidebar);
 }
+
+

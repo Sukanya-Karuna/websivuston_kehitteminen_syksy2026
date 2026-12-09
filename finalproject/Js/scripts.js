@@ -8,17 +8,17 @@ var sidebarOpen = false;
 var sidebar = document.getElementById("sidebar");
 
 function openSidebar() {
-    if (!sidebarOpen && sidebar) {
-        sidebar.classList.add("sidebar-responsive");
-        sidebarOpen = true;
-    }
+  if (!sidebarOpen && sidebar) {
+    sidebar.classList.add("sidebar-responsive");
+    sidebarOpen = true;
+  }
 }
 
 function closeSidebar() {
-    if (sidebarOpen && sidebar) {
-        sidebar.classList.remove("sidebar-responsive");
-        sidebarOpen = false;
-    }
+  if (sidebarOpen && sidebar) {
+    sidebar.classList.remove("sidebar-responsive");
+    sidebarOpen = false;
+  }
 }
 
 
@@ -29,11 +29,11 @@ var menuIcon = document.querySelector(".menu-icon");
 var closeIcon = document.querySelector(".sidebar-title > span");
 
 if (menuIcon) {
-    menuIcon.addEventListener("click", openSidebar);
+  menuIcon.addEventListener("click", openSidebar);
 }
 
 if (closeIcon) {
-    closeIcon.addEventListener("click", closeSidebar);
+  closeIcon.addEventListener("click", closeSidebar);
 }
 
 
@@ -47,73 +47,146 @@ const barColors = ["blue", "darkgreen", "yellow", "gray", "purple"];
 const ctx = document.getElementById('TopProducts');
 
 new Chart(ctx, {
-    type: "bar",
-    data: {
-        labels: xValues,
-        datasets: [{
-            backgroundColor: barColors,
-            data: yValues
-        }]
-    },
-    options: {
-        plugins: {
-            legend: { display: false },
-            title: {
-                display: true,
+  type: "bar",
+  data: {
+    labels: xValues,
 
-                color: "#ffffff",
-                font: {
-                    size: 18,
-                    weight: "bold"
-                }
-            }
+    datasets: [{
+      backgroundColor: barColors,
+      borderColor: "white",
+      borderWidth: 1,
+      bordercolor: "barColors",
+      data: yValues
 
+    }],
+  },
+  options: {
+    plugins: {
+      legend: { display: false },
+      title: {
+        display: true,
+
+        color: "#fffbfb",
+        font: {
+          size: 18,
+          weight: "bold"
         }
+      }
+    },
+    scales: {
+      y: {
+        ticks: {
+          color: "black",
+          weight: "bold",
+          fontfamily: "ADLaM Display",
+        }
+      },
+      x: {
+        ticks: {
+          color: "black",
+          weight: "bold",
+          fontfamily: "ADLaM Display",
+        }
+      }
     }
+  }
+
 });
+
 
 /*Purchase and Sales Order- LINE*/
 
-const PurchaseOrders = [,"Travel luggage", "Packing cubes", "Luggage scales", "Packing cubesi", "Eye masks"];
-const PurchaseOrderamount = [700,500,800,199,987,549,580,251,214,1400,795];
-const salesOrders = ["Travel luggage", "Packing cubes", "Luggage scales", "Packing cubesi", "Eye masks"];
-const salesOrderamount = [100,500,80,19,987,549,50,251,21,1050,79];
+const PurchaseOrders = ["Luggage", "Packing cubes", "Luggage scales", "Packing cubesi", "Eye masks", "Travel neck pillows"];
+const PurchaseOrderamount = [600, 500, 800, 689, 1087, 800, 900];
+const salesOrders = ["Luggage", "Packing cubes", "Luggage scales", "Packing cubesi", "Eye masks", "Travel neck pillows"];
+const salesOrderamount = [ 500, 300, 190, 387, 549, 800, 320];
 
 const ctx2 = document.getElementById('PurchaseandSalesOrder');
 
 new Chart(ctx2, {
   type: "line",
   data: {
-        labels: PurchaseOrders,
+    labels: PurchaseOrders,
     datasets: [{
-            label: "Purchase Orders",
-            data: PurchaseOrderamount,
-            fill: false,
-            tension: 0.3,
-            backgroundColor: "#8b5cf6",
-            borderColor: "#8b5cf6",
-            borderWidth: 3
+      label: "Purchase Orders",
+      data: PurchaseOrderamount,
+      fill: false,
+      tension: 0.3,
+      backgroundColor: "#4c00ff",
+      borderColor: "#510feb",
+      borderWidth: 3
     },
-    {label: "Sales Orders",
-                data: salesOrderamount,
-                fill: false,
-                tension: 0.3,
-                backgroundColor: "#10b981",
-                borderColor: "#10b981",
-                borderWidth: 3}
-]
+    {
+      label: "Sales Orders",
+      data: salesOrderamount,
+      fill: false,
+      tension: 0.3,
+      backgroundColor: "#ea0c0c",
+      borderColor: "#c10808",
+      borderWidth: 3
+    }]
   },
   options: {
     plugins: {
-      legend: {display:false},
+      legend: {
+        display: true,
+        position: "top",
+        labels: {
+          color: "black",
+          font: { size: 14, weight: "bold", family: "ADLaM Display" }
+        }
+      },
       title: {
         display: true,
-        text: "Purchase Orders",
-        font: {size:16}
+
+        font: { size: 16 }
+      }
+    },
+    scales: {
+      y: {
+        ticks: {
+          color: "black",
+          weight: "bold",
+          fontfamily: "ADLaM Display",
+        }
+      },
+      x: {
+        ticks: {
+          color: "black",
+          weight: "bold",
+          fontfamily: "ADLaM Display",
+        }
       }
     }
   }
 });
+// Galleries and slideshows
+let slideIndex = 1;
+showSlides(slideIndex);
 
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
 
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("products");
+  let dots = document.getElementsByClassName("demo");
+  let captionText = document.getElementById("caption");
+  if (n > slides.length) { slideIndex = 1 }
+  if (n < 1) { slideIndex = slides.length }
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex - 1].style.display = "block";
+  dots[slideIndex - 1].className += " active";
+  captionText.innerHTML = dots[slideIndex - 1].alt;
+}
 

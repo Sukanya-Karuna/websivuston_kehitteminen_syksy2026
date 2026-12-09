@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGSWAY-Settings</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/Settings.css">
+    <link rel="stylesheet" href="../Styles/sidebar.css">
+</head>
+
+<body>
+
+    <div class="grid-container">
+        <!--Hader-->
+        <header class="header">
+            <div class="menu-icon" onclick="openSidebar()">
+                <span class="material-icons-outlined">menu</span>
+            </div>
+
+            <div class="header-left">
+                <h1>Settings</h1>
+            </div>
+        </header>
+        <aside id="sidebar">
+            <div class="sidebar-title">
+                <div class="sidebar-brand"><span class="material-icons-outlined">shopping_cart</span> WINGSWAY ERP</div>
+                <span class="material-icons-outlined" onclick="closeSidebar()">close</span>
+            </div>
+            <ul class="sidebar-list">
+                <li class="sidebar-list-item">
+
+                    <span class="material-icons-outlined">dashboard</span><a href="../HTML/index.html">Dashboard</a>
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">inventory_2</span><a href="../HTML/Products.html">Products</a>
+                </li>
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">groups</span><a href="../HTML/Customer.html">Customers</a>
+                </li>
+
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">handshake</span><a href="../HTML/Suppliers.html">Suppliers</a>
+                </li>
+
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">shopping_cart</span><a href="../HTML/Purchase-Management.html">Purchase Management</a>
+                </li>
+
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">settings</span><a href="../HTML/Settings.html">Settings</a>
+                </li>
+            </ul>
+        </aside>
+        <main class="main-container">
+
+
+
+            <div class="settings-layout">
+
+                <!-- Settings Menu -->
+                <div class="settings-menu">
+
+                    <button class="menu-item active" data-page="Profiles">
+                        <span class="material-icons-outlined">account_circle</span>
+                        Profiles
+                    </button>
+
+                    <button class="menu-item" data-page="Passwords and autofill">
+                        <span class="material-icons-outlined">key</span>
+                        Passwords
+                    </button>
+
+                    <button class="menu-item" data-page="Appearance">
+                        <span class="material-icons-outlined">palette</span>
+                        Appearance
+                    </button>
+
+                    <button class="menu-item" data-page="Languages">
+                        <span class="material-icons-outlined">translate</span>
+                        Languages
+                    </button>
+
+                    <button class="menu-item" data-page="Accessibility">
+                        <span class="material-icons-outlined">accessibility</span>
+                        Accessibility
+                    </button>
+
+                    <button class="menu-item" data-page="Reset settings">
+                        <span class="material-icons-outlined">restart_alt</span>
+                        Reset settings
+                    </button>
+
+                    <div class="spacer"></div>
+
+
+                    <button class="menu-item" data-page="About WINGSWAY">
+                        <span class="material-icons-outlined">info</span>
+                        About WINGSWAY
+                    </button>
+
+                </div>
+
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../Js/Settings.js"></script>
+</body>
+
+</html>

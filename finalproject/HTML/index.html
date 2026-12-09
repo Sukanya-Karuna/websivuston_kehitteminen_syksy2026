@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> WINGSWAY|Inventory ERP</title>
+    <title>WINGSWAY|Inventory ERP</title>
     <!--CSS-->
     <link rel="stylesheet" href="../Styles/styles.css">
-    <!--font-->
-    <link
-        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+    <link rel="stylesheet" href="../Styles/sidebar.css">
+   
+
+
     <!---icon-->
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
 </head>
@@ -29,18 +29,21 @@
                 <div class="search-box">
                     <span class="material-icons-outlined">search</span>
 
-                    <input type="text" placeholder="Search products,suppliers...">
+                    <input type="text" placeholder="Search products, suppliers...">
                 </div>
             </div>
             <div class="header-right">
                 <div class="notification">
-                    <span class="material-icons-outlined">notifications</span> <span class="badge">5</span></div>
-                    <div class="mail">
-                        <span class="material-icons-outlined">mail</span><span class="badge">15</span></div>
-                        <div class="profile">
-                            <span class="material-icons-outlined">account_circle</span><span class="badge">2</span>
-                        </div>
-                    </div>
+                    <span class="material-icons-outlined">notifications</span> <span class="badge">5</span>
+                </div>
+                <div class="mail">
+                    <span class="material-icons-outlined">mail</span><span class="badge">15</span>
+                </div>
+                <div class="profile">
+                    <span class="material-icons-outlined">account_circle</span><span class="badge">2</span>
+                </div>
+
+            </div>
         </header>
         <aside id="sidebar">
             <div class="sidebar-title">
@@ -49,27 +52,27 @@
             </div>
             <ul class="sidebar-list">
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">dashboard</span> <a href="../HTML/index.html">Dashboard</a>
+
+                    <span class="material-icons-outlined">dashboard</span><a href="../HTML/index.html">Dashboard</a>
                 </li>
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">inventory_2</span> <a href="../HTML/Products.html">Products</a>
+                    <span class="material-icons-outlined">inventory_2</span><a href="../HTML/Products.html">Products</a>
                 </li>
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">category</span> Categories
-                </li>
-                <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">support_agent</span> Customers
+                    <span class="material-icons-outlined">groups</span><a href="../HTML/Customer.html">Customers</a>
                 </li>
 
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">handshake</span>Suppliers
-                </li>
-                <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">list_alt</span>Purchase Orders
+                    <span class="material-icons-outlined">handshake</span><a href="../HTML/Suppliers.html">Suppliers</a>
                 </li>
 
                 <li class="sidebar-list-item">
-                    <span class="material-icons-outlined">settings</span> Settings
+                    <span class="material-icons-outlined">shopping_cart</span><a href="../HTML/Purchase-Management.html">Purchase
+                        Management</a>
+                </li>
+
+                <li class="sidebar-list-item">
+                    <span class="material-icons-outlined">settings</span><a href="../HTML/Settings.html">Settings</a>
                 </li>
             </ul>
         </aside>
@@ -92,23 +95,23 @@
                 <div class="card">
                     <div class="card-inner">
                         <h3>Total Stock Units</h3>
-                        <span class="material-icons-outlined">category</span>
+                        <span class="material-icons-outlined">warehouse</span>
                     </div>
                     <h1>90000</h1>
                 </div>
                 <div class="card">
                     <div class="card-inner">
                         <h3>Today's Sales</h3>
-                        <span class="material-icons-outlined">groups</span>
+                        <span class="material-icons-outlined">payments</span>
                     </div>
                     <h1>€50000</h1>
                 </div>
                 <div class="card">
                     <div class="card-inner">
                         <h3>Low Stock Alerts</h3>
-                        <span class="material-icons-outlined">notification_important</span>
+                        <span class="material-icons-outlined">warning</span>
                     </div>
-                    <h1>75</h1>
+                    <h1>3</h1>
                 </div>
             </div>
 
@@ -118,7 +121,7 @@
             <div class="charts">
 
                 <div class="charts-card">
-                    <h2 class="chart-title">Top 5 Products</h2>
+                    <h2 class="chart-title">Top 5 Products by Sales Quantity</h2>
                     <canvas id="TopProducts" style="width:100%;max-width:700px"></canvas>
                 </div>
 
@@ -126,11 +129,76 @@
                     <h2 class="chart-title">Purchase and Sales</h2>
                     <canvas id="PurchaseandSalesOrder" style="width:100%;max-width:600px"></canvas>
                 </div>
-              
+
 
             </div>
+            <!--Galleries and slideshows-->
+            <h2 style="text-align:center">Our Products</h2>
+
+            <div class="container-galleri">
+                <div class="products">
+                    <div class="numbertext">1 / 5</div>
+                    <img src="../IMAGES/Eye masks.png" alt="Eye masks" >
+                </div>
+
+                <div class="products">
+                    <div class="numbertext">2 / 5</div>
+                    <img src="../IMAGES/Luggage cover.png" alt="Luggage cover">
+                </div>
+
+                <div class="products">
+                    <div class="numbertext">3 / 5</div>
+                    <img src="../IMAGES/Luggage scales.png" alt="Luggage scales" >
+                </div>
+
+                <div class="products">
+                    <div class="numbertext">4 / 5</div>
+                    <img src="../IMAGES/Luggage tags.png" alt="Luggage tags" >
+                </div>
+
+                <div class="products">
+                    <div class="numbertext">5 / 5</div>
+                    <img src="../IMAGES/Luggage trackers.png" alt="Luggage trackers" >
+                </div>
+
+
+
+                <a class="prev" onclick="plusSlides(-1)">❮</a>
+                <a class="next" onclick="plusSlides(1)">❯</a>
+
+                <div class="caption-container">
+                    <p id="caption"></p>
+                </div>
+
+                <div class="row">
+                    <div class="column">
+                        <img class="demo cursor" src="../IMAGES/Eye masks.png" style="width:100%"
+                            onclick="currentSlide(1)" alt="Eye masks">
+                    </div>
+                    <div class="column">
+                        <img class="demo cursor" src="../IMAGES/Luggage cover.png" style="width:100%"
+                            onclick="currentSlide(2)" alt="Luggage cover">
+                    </div>
+                    <div class="column">
+                        <img class="demo cursor" src="../IMAGES/Luggage scales.png" style="width:100%"
+                            onclick="currentSlide(3)" alt="Luggage scales">
+                    </div>
+                    <div class="column">
+                        <img class="demo cursor" src="../IMAGES/Luggage tags.png" style="width:100%"
+                            onclick="currentSlide(4)" alt="Luggage tags">
+                    </div>
+                    <div class="column">
+                        <img class="demo cursor" src="../IMAGES/Luggage trackers.png" style="width:100%"
+                            onclick="currentSlide(5)" alt="Luggage trackers">
+                    </div>
+
+                </div>
+            </div>
+
+
+
         </main>
-        
+
     </div>
     <!--SCRIPTS-->
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1"></script>

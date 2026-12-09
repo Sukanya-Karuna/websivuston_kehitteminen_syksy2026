@@ -1,0 +1,136 @@
+/* Sidebar */
+
+#sidebar {
+    grid-area: sidebar;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 260px;
+    height: 100vh;
+
+    background: linear-gradient(180deg, #062a64, #ccced1);
+
+    border-right: 1px solid rgba(255,255,255,0.1);
+
+    overflow-y: auto;
+
+    transition: all 0.4s;
+}
+.sidebar-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 22px;
+    margin-bottom: 20px;
+}
+
+.sidebar-brand {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+.sidebar-brand .material-icons-outlined {
+    color: #36baff;
+}
+
+.sidebar-title > span {
+    display: none;
+    cursor: pointer;
+}
+
+.sidebar-list {
+    padding: 0;
+    margin-top: 15px;
+    list-style: none;
+}
+
+.sidebar-list-item {
+    padding: 17px 22px;
+    margin: 7px 12px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    color: #d5e5ff;
+
+    border-radius: 10px;
+    transition: 0.3s;
+     display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+}
+.sidebar-list-item a {
+    white-space: nowrap;
+    font-size: 15px;
+}
+
+.sidebar-list-item:hover {
+    background: linear-gradient(90deg, #0874d1, #159ee8);
+    color: white;
+    cursor: pointer;
+
+    transform: translateX(5px);
+}
+
+.sidebar-list-item .material-icons-outlined {
+    margin-right: 10px;
+    font-size: 23px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.sidebar-responsive {
+    display: block !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 260px;
+    height: 100vh;
+    z-index: 1000;
+}
+
+
+
+
+/* MOBILE SIDEBAR */
+
+@media screen and (max-width: 992px) {
+    #sidebar {
+        transform: translateX(-100%);
+    }
+
+    #sidebar.sidebar-responsive {
+        transform: translateX(0);
+    }
+
+    .sidebar-title > span {
+        display: inline;
+    }
+}
+@media screen and (max-width: 992px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: 0.2fr 3fr;
+    grid-template-areas: 
+    "header"
+    "main";
+  }
+  #sidebar {
+    display: none;
+  }
+  .menu-icon {
+    display: inline;
+  }
+  .sidebar-title > span {
+display: inline;
+  }
+}
