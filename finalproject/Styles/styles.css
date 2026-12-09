@@ -266,7 +266,7 @@ body {
 }
 
 
-/*---- media queries------*/
+/* media queries */
 @media screen and (max-width: 992px) {
 
     .grid-container {
@@ -324,6 +324,31 @@ body {
 
     .header-right {
         gap: 15px;
+    }
+}
+@media screen and (max-width: 600px) {
+    .header {
+        padding: 0 10px;
+    }
+
+    .header-right {
+        gap: 8px;
+        min-width: 0;
+    }
+
+    .search-box {
+        width: auto;
+        flex: 1;
+        min-width: 0;
+        padding: 8px;
+    }
+
+    .search-box input {
+        min-width: 0;
+    }
+
+    .notification {
+        right: 0;
     }
 }
 
@@ -474,5 +499,5 @@ img {
 .hero {
     width: 100%;
     min-height: 100vh;
-    color: #0874d1;
+    color: #62d108;
 }
