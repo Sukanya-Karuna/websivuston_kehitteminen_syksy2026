@@ -96,10 +96,10 @@ new Chart(ctx, {
 
 /*Purchase and Sales Order- LINE*/
 
-const PurchaseOrders = ["Luggage", "Packing cubes", "Luggage scales", "Packing cubesi", "Eye masks", "Travel neck pillows"];
-const PurchaseOrderamount = [600, 500, 800, 689, 1087, 800, 900];
-const salesOrders = ["Luggage", "Packing cubes", "Luggage scales", "Packing cubesi", "Eye masks", "Travel neck pillows"];
-const salesOrderamount = [ 500, 300, 190, 387, 549, 800, 320];
+const PurchaseOrders = ["Luggage", "Packing cubes", "Travel toiletry bags", "Packing cubesi", "Eye masks", "Travel neck pillows","Luggage trackers"];
+const PurchaseOrderamount = [600, 500, 500, 689, 800, 900, 700];
+const salesOrders = ["Luggage", "Packing cubes", "Travel toiletry bags", "Packing cubesi", "Eye masks", "Travel neck pillows","Luggage trackers"];
+const salesOrderamount = [ 500, 300, 480, 387, 800, 320, 660];
 
 const ctx2 = document.getElementById('PurchaseandSalesOrder');
 

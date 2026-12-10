@@ -2,7 +2,7 @@
 body {
   margin: 0;
   padding: 0;
-background-color: black;
+background-color: rgb(5, 93, 151);
   color: white;
   font-family: 'Courier New', Courier, monospace;
 }
@@ -37,7 +37,7 @@ color:rgb(255, 255, 255);
 }
 h1 {
     font-family: lucida sans, sans-serif;
-    font-size: 30px;
+    font-size: 20px;
 
 }
 
