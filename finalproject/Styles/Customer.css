@@ -52,10 +52,10 @@ body {
     justify-content: space-between;
 
     background: #8ab6d5;
-    color: #000;
+    color: #000000;
 
     border-radius: 12px;
-    box-shadow: 0 10px 40px -5px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 10px 40px -5px rgba(235, 4, 4, 0.2);
 
     position: sticky;
     top: 0;
@@ -132,7 +132,7 @@ body {
     border: 1px solid rgba(105, 190, 255, 0.2);
     border-radius: 16px;
 
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 8px 20px rgba(238, 5, 5, 0.2);
 
     transition: all 0.3s ease;
 }
@@ -178,7 +178,7 @@ body {
 
 .table-container h3 {
     margin-bottom: 15px;
-    color: #000;
+    color: #000000;
     font-size: 25px;
     font-weight: 700;
 }
@@ -214,36 +214,46 @@ body {
     background: #102b50;
     color: white;
     font-weight: 700;
+    font-size: 20px;
+    
 }
 
 .table-responsive tbody tr {
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #03311e;
 }
 
 .table-responsive tbody tr:hover {
     background: #eaf5ff;
 }
 
-.status-active {
+td.status-active {
+   
+
     color: #087b43;
     font-weight: 700;
 }
+td.status-inactive {
+    color: #d12d2d;
+    font-weight: 700;
 
 .status-inactive {
     color: #d12d2d;
     font-weight: 700;
+}
 }
 
 
 /* ADD CUSTOMER FORM */
 
 #addcustomer {
-    margin-top: 35px;
-    padding: 25px;
 
-    background: rgba(255, 255, 255, 0.85);
+    padding: 9px 6px 0px 6px;
+gap: 10px;
+    width: 100%;
+    max-width: 500px;
+
     border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 25px 20px rgba(165, 24, 24, 0.12);
 }
 
 #addcustomer h2 {
@@ -253,9 +263,6 @@ body {
     color: #012e08;
     font-size: 30px;
     font-weight: 700;
-
-    background: linear-gradient(135deg, #11b6df, #feffff);
-    border-radius: 8px;
 }
 
 .formtext {
