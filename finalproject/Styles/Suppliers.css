@@ -1,7 +1,7 @@
 
-/* =====================================
+/* =========================================
    GLOBAL RESET
-===================================== */
+========================================= */
 
 * {
     margin: 0;
@@ -9,17 +9,16 @@
     box-sizing: border-box;
 }
 
-html,
-body {
-    width: 100%;
-    min-height: 100%;
-    overflow-x: hidden;
+html {
+    scroll-behavior: smooth;
 }
 
 body {
+    width: 100%;
     min-height: 100vh;
+    overflow-x: hidden;
     background: linear-gradient(135deg, #035497, #012506, #75cdf0);
-    color: white;
+    color: #ffffff;
     font-family: 'Courier New', Courier, monospace;
 }
 
@@ -28,30 +27,32 @@ body {
     line-height: 1;
 }
 
-/* =====================================
+
+/* =========================================
    MAIN GRID LAYOUT
-===================================== */
+========================================= */
 
 .grid-container {
     display: grid;
     grid-template-columns: 260px minmax(0, 1fr);
-    grid-template-rows: 80px 1fr;
+    grid-template-rows: 80px minmax(0, 1fr);
+
     grid-template-areas:
         "sidebar header"
         "sidebar main";
 
     width: 100%;
-    max-width: 100%;
     min-height: 100vh;
-    overflow-x: clip;
 }
 
-/* =====================================
+
+/* =========================================
    HEADER
-===================================== */
+========================================= */
 
 .header {
     grid-area: header;
+
     height: 80px;
     min-width: 0;
     padding: 0 30px;
@@ -59,18 +60,20 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
 
     background: rgba(5, 20, 48, 0.75);
     backdrop-filter: blur(15px);
+
     border-bottom: 1px solid rgba(255,255,255,0.12);
     box-shadow: 0 5px 20px rgba(0,0,0,0.2);
 }
 
 .header h1 {
     margin: 0;
+    color: white;
     font-family: 'Lucida Sans', sans-serif;
     font-size: 30px;
+    font-weight: bold;
 }
 
 .menu-icon {
@@ -78,21 +81,25 @@ body {
     cursor: pointer;
 }
 
-/* =====================================
+
+/* =========================================
    MAIN CONTENT
-===================================== */
+========================================= */
 
 .main-container {
     grid-area: main;
+
     width: 100%;
-    max-width: 100%;
     min-width: 0;
     padding: 25px;
 
     overflow-x: hidden;
     overflow-y: auto;
 
-    font-family: 'Trebuchet MS',
+    color: wheat;
+
+    font-family:
+        'Trebuchet MS',
         'Lucida Sans Unicode',
         'Lucida Grande',
         Arial,
@@ -105,83 +112,140 @@ body {
     min-width: 0;
 }
 
+
+/* =========================================
+   PAGE TITLES
+========================================= */
+
 .main-title {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
     gap: 15px;
+
     margin-bottom: 20px;
 }
 
 .main-title h2 {
+    margin: 0;
+    color: #ffffff;
     font-size: 25px;
     font-weight: bold;
 }
 
-/* =====================================
-   CATEGORY CARDS
-===================================== */
+.main-container h2 {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   ADD SUPPLIER BUTTON
+========================================= */
+
+.btn-success {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 10px 18px;
+
+    color: white;
+    background: linear-gradient(135deg, #087b43, #0aab61);
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.btn-success:hover {
+    background: #0ac477;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   SUPPLIER CATEGORY CARDS
+========================================= */
 
 .main-cards {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
+
     gap: 20px;
     margin: 25px 0;
 }
 
 .card {
-    min-width: 0;
-    min-height: 115px;
-    padding: 25px 18px;
-
     display: flex;
     align-items: center;
     justify-content: center;
 
+    min-width: 0;
+    min-height: 115px;
+
+    padding: 25px 18px;
+
     color: white;
+
     background: linear-gradient(145deg, #123e75, #071e43);
+
     border: 1px solid rgba(105,190,255,0.2);
     border-radius: 16px;
 
     box-shadow: 0 8px 20px rgba(0,0,0,0.2);
 
     cursor: pointer;
+
     transition: all 0.3s ease;
 }
 
 .card:hover,
 .card.active {
     transform: translateY(-5px);
+
     background: linear-gradient(145deg, #1266b4, #07336d);
+
     border-color: #46baff;
+
     box-shadow: 0 12px 25px rgba(0,0,0,0.35);
 }
 
 .card-inner {
+    width: 100%;
     text-align: center;
 }
 
 .card-inner h3 {
     margin: 0;
+
     color: white;
+
     font-size: 18px;
     font-weight: 700;
     line-height: 1.5;
 }
 
-/* =====================================
-   SUPPLIER TABLE SECTIONS
-===================================== */
+
+/* =========================================
+   SUPPLIER CATEGORY SECTIONS
+========================================= */
 
 .supplier-section,
 #suppliersSection {
     width: 100%;
     max-width: 100%;
     min-width: 0;
+
     margin: 25px 0;
     padding: 25px;
 
     background: rgba(5,24,53,0.85);
+
     border: 1px solid rgba(110,190,255,0.2);
     border-radius: 16px;
 
@@ -194,14 +258,21 @@ body {
 .supplier-section h5,
 #suppliersSection h5 {
     margin-bottom: 20px;
+
     color: #65caff;
+
+    font-size: 20px;
     font-weight: bold;
 }
 
-/* Horizontal table scrolling */
+
+/* =========================================
+   SUPPLIER TABLES
+========================================= */
 
 .table-responsive {
     display: block;
+
     width: 100%;
     max-width: 100%;
     min-width: 0;
@@ -211,33 +282,46 @@ body {
 
     -webkit-overflow-scrolling: touch;
     scrollbar-width: thin;
+    scrollbar-color: #42baff #102b50;
 }
 
 .supplier-section table,
 #suppliersSection table {
     width: 100%;
     min-width: 750px;
+
     border-collapse: collapse;
+    border-spacing: 0;
+
+    color: white;
+    background: transparent;
 }
 
 .supplier-section th,
 .supplier-section td,
 #suppliersSection th,
 #suppliersSection td {
-    padding: 12px 10px;
+    padding: 13px 12px;
+
     font-size: 14px;
     text-align: left;
+
     white-space: nowrap;
 }
 
 .supplier-section th,
 #suppliersSection th {
     color: #70d2ff;
-    background: rgba(16,43,80,0.8);
+
+    background: rgba(16,43,80,0.95);
+
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
 .supplier-section td,
 #suppliersSection td {
+    color: #ffffff;
     font-family: Arial, sans-serif;
 }
 
@@ -251,45 +335,64 @@ body {
     background: rgba(66,186,255,0.12);
 }
 
-/* =====================================
+.supplier-section tbody tr:last-child,
+#suppliersSection tbody tr:last-child {
+    border-bottom: none;
+}
+
+
+/* =========================================
    TOTAL SUPPLIERS CARD
-===================================== */
+========================================= */
 
 .cardtotal {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
     width: 260px;
     min-height: 130px;
+
     margin: 25px 0;
     padding: 22px;
 
     color: white;
+
     background: linear-gradient(135deg, #4211a0, #142e79);
+
     border: 1px solid rgba(255,255,255,0.15);
     border-radius: 16px;
 
     box-shadow: 0 8px 20px rgba(0,0,0,0.25);
 
     cursor: pointer;
-    transition: 0.3s;
+
+    transition: all 0.3s ease;
 }
 
 .cardtotal:hover {
     transform: translateY(-5px);
+
     box-shadow: 0 12px 25px rgba(0,0,0,0.4);
 }
 
 .cardtotal h3 {
+    margin: 0;
+    color: white;
     font-size: 19px;
 }
 
 .cardtotal h1 {
     margin-top: 10px;
+
     color: #70d2ff;
     font-size: 35px;
 }
 
-/* =====================================
+
+/* =========================================
    SEARCH BOX
-===================================== */
+========================================= */
 
 .search-box {
     display: flex;
@@ -298,21 +401,30 @@ body {
 
     width: 100%;
     max-width: 400px;
+
     margin: 15px 0;
-    padding: 10px 15px;
+    padding: 12px 15px;
 
     background: rgba(255,255,255,0.1);
+
     border: 1px solid rgba(255,255,255,0.15);
     border-radius: 10px;
+
+    transition: 0.3s ease;
 }
 
 .search-box input {
     width: 100%;
     min-width: 0;
+
     color: white;
+
     background: transparent;
+
     border: none;
     outline: none;
+
+    font-size: 14px;
 }
 
 .search-box input::placeholder {
@@ -321,20 +433,26 @@ body {
 
 .search-box:focus-within {
     border-color: #42baff;
+    box-shadow: 0 0 8px rgba(66,186,255,0.25);
 }
 
-/* =====================================
-   ADD SUPPLIER FORM
-===================================== */
+
+/* =========================================
+   ADD NEW SUPPLIER FORM
+========================================= */
 
 #addSupplier {
+    display: block;
+
     width: 100%;
     max-width: 100%;
     min-width: 0;
+
     margin: 30px 0;
-    padding: 25px;
+    padding: 30px;
 
     background: rgba(5,24,53,0.85);
+
     border: 1px solid rgba(110,190,255,0.2);
     border-radius: 16px;
 
@@ -343,43 +461,52 @@ body {
 
 #addSupplier h2 {
     margin-bottom: 25px;
+
     color: #65caff;
-}
 
-.form-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 15px 25px;
-}
-
-.form-group {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
+    font-size: 25px;
+    font-weight: bold;
 }
 
 .formtext {
     display: block;
-    margin-bottom: 8px;
+
+    margin: 12px 0 8px;
+
     color: #65caff;
+
+    font-size: 15px;
     font-weight: bold;
 }
 
 .formbox {
+    display: block;
+
     width: 100%;
+    max-width: 500px;
     min-width: 0;
-    margin-bottom: 10px;
-    padding: 12px;
+
+    margin-bottom: 12px;
+    padding: 12px 14px;
 
     color: white;
+
     background: #102b50;
+
     border: 1px solid #426b99;
     border-radius: 8px;
+
+    font-size: 15px;
+
+    transition: 0.3s ease;
 }
 
 .formbox:focus {
     outline: none;
+
     border-color: #39baff;
+
+    box-shadow: 0 0 8px rgba(57,186,255,0.2);
 }
 
 .formbox option {
@@ -388,44 +515,67 @@ body {
 }
 
 .formAdd {
+    display: inline-block;
+
     margin-top: 15px;
-    padding: 11px 28px;
+    padding: 12px 35px;
 
     color: white;
+
     background: linear-gradient(135deg, #087b43, #0aab61);
+
     border: none;
     border-radius: 8px;
 
+    font-size: 15px;
+    font-weight: bold;
+
     cursor: pointer;
-    transition: 0.3s;
+
+    transition: all 0.3s ease;
 }
 
 .formAdd:hover {
     background: #0ac477;
+    transform: translateY(-2px);
 }
 
-.empty-message {
-    padding: 20px;
-    color: #c3d3e8;
-    text-align: center;
+
+/* =========================================
+   HORIZONTAL DIVIDER
+========================================= */
+
+.main-container hr {
+    margin: 30px 0;
+
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.25);
 }
 
-/* =====================================
+
+/* =========================================
    TABLET RESPONSIVENESS
-===================================== */
+========================================= */
 
 @media screen and (max-width: 1200px) {
 
     .main-cards {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
 }
+
+
+/* =========================================
+   MOBILE SIDEBAR AND MAIN LAYOUT
+========================================= */
 
 @media screen and (max-width: 992px) {
 
     .grid-container {
         grid-template-columns: minmax(0, 1fr);
-        grid-template-rows: 70px 1fr;
+        grid-template-rows: 70px minmax(0, 1fr);
+
         grid-template-areas:
             "header"
             "main";
@@ -437,9 +587,11 @@ body {
 
     #sidebar.sidebar-responsive {
         display: block;
+
         position: fixed;
         top: 0;
         left: 0;
+
         z-index: 1000;
 
         width: 260px;
@@ -450,11 +602,15 @@ body {
 
     .menu-icon {
         display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
         cursor: pointer;
     }
 
     .sidebar-title > span {
         display: inline;
+        cursor: pointer;
     }
 
     .header {
@@ -463,39 +619,76 @@ body {
 
     .main-container {
         grid-column: 1;
+
         width: 100%;
         min-width: 0;
+
         padding: 20px;
     }
 
     .supplier-section,
     #suppliersSection {
-        padding: 15px;
+        padding: 18px;
     }
+
 }
 
-/* =====================================
+
+/* =========================================
    SMALL TABLETS
-===================================== */
+========================================= */
 
 @media screen and (max-width: 768px) {
 
+    .header {
+        padding: 0 20px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .main-container {
+        padding: 15px;
+    }
+
+    .main-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .card {
+        min-height: 105px;
+        padding: 18px 10px;
+    }
+
+    .card-inner h3 {
+        font-size: 16px;
+    }
+
     .table-responsive th,
     .table-responsive td {
-        padding: 8px 6px;
+        padding: 10px 8px;
         font-size: 13px;
     }
+
+    #addSupplier {
+        padding: 22px;
+    }
+
 }
 
-/* =====================================
+
+/* =========================================
    MOBILE RESPONSIVENESS
-===================================== */
+========================================= */
 
 @media screen and (max-width: 600px) {
 
     .header {
         height: 65px;
         min-height: 65px;
+
         padding: 0 12px;
     }
 
@@ -507,6 +700,7 @@ body {
     .main-container {
         width: 100%;
         min-width: 0;
+
         padding: 10px;
     }
 
@@ -517,11 +711,13 @@ body {
     .main-cards {
         grid-template-columns: minmax(0, 1fr);
         gap: 12px;
+
+        margin: 15px 0;
     }
 
     .card {
-        min-height: 105px;
-        padding: 18px;
+        min-height: 95px;
+        padding: 15px;
     }
 
     .card-inner h3 {
@@ -532,6 +728,7 @@ body {
     #suppliersSection {
         width: 100%;
         min-width: 0;
+
         margin: 15px 0;
         padding: 12px;
     }
@@ -542,13 +739,11 @@ body {
         font-size: 18px;
     }
 
-    /* Table scroll stays inside its wrapper */
-
     .table-responsive {
         width: 100%;
         max-width: 100%;
+
         overflow-x: auto;
-        overflow-y: hidden;
     }
 
     .supplier-section table,
@@ -568,6 +763,7 @@ body {
 
     .cardtotal {
         width: 100%;
+        min-height: 120px;
     }
 
     .container-fluid {
@@ -575,25 +771,33 @@ body {
         padding-left: 5px;
     }
 
-    .form-grid {
-        grid-template-columns: 1fr;
-    }
-
     #addSupplier {
         padding: 15px;
+    }
+
+    #addSupplier h2 {
+        font-size: 21px;
+    }
+
+    .formbox {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .formAdd {
+        width: 100%;
     }
 
     .search-box {
         max-width: 100%;
     }
 
-    .customer-toolbar {
-        flex-direction: column;
-        align-items: stretch;
-    }
 }
 
-/*SMALL MOBILE DEVICES*/
+
+/* =========================================
+   EXTRA SMALL MOBILE DEVICES
+========================================= */
 
 @media screen and (max-width: 376px) {
 
@@ -617,9 +821,20 @@ body {
         font-size: 17px;
     }
 
-    .table-responsive th,
-    .table-responsive td {
+    .supplier-section th,
+    .supplier-section td,
+    #suppliersSection th,
+    #suppliersSection td {
         padding: 6px 5px;
         font-size: 11px;
     }
+
+    .main-title h2 {
+        font-size: 19px;
+    }
+
+    #addSupplier {
+        padding: 12px;
+    }
+
 }

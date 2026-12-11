@@ -5,10 +5,11 @@
 }
 
 body {
+     margin: 0;
+    padding: 0;
     background: linear-gradient(135deg, #035497, #033e41, #75cdf0);
     color: rgb(255, 255, 255);
-   
-    min-height: 100vh;
+    font-family: courier, sans-serif;
 }
 
 .material-icons-outlined {
