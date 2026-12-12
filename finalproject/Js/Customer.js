@@ -1,29 +1,35 @@
+
 // SIDEBAR TOGGLE
 
-document.addEventListener("DOMContentLoaded", function () {
+var sidebarOpen = false;
+var sidebar = document.getElementById("sidebar");
 
-    const sidebar = document.getElementById("sidebar");
-    const menuIcon = document.querySelector(".menu-icon");
-    const closeIcon = document.querySelector(".sidebar-title > span");
-
-    function openSidebar() {
-        if (sidebar) {
-            sidebar.classList.add("sidebar-responsive");
-        }
+function openSidebar() {
+    if (!sidebarOpen && sidebar) {
+        sidebar.classList.add("sidebar-responsive");
+        sidebarOpen = true;
     }
+}
 
-    function closeSidebar() {
-        if (sidebar) {
-            sidebar.classList.remove("sidebar-responsive");
-        }
+function closeSidebar() {
+    if (sidebarOpen && sidebar) {
+        sidebar.classList.remove("sidebar-responsive");
+        sidebarOpen = false;
     }
+}
 
-    if (menuIcon) {
-        menuIcon.addEventListener("click", openSidebar);
-    }
 
-    if (closeIcon) {
-        closeIcon.addEventListener("click", closeSidebar);
-    }
 
-});
+/*SIDEBAR BUTTON EVENTS*/
+
+
+var menuIcon = document.querySelector(".menu-icon");
+var closeIcon = document.querySelector(".sidebar-title > span");
+
+if (menuIcon) {
+  menuIcon.addEventListener("click", openSidebar);
+}
+
+if (closeIcon) {
+  closeIcon.addEventListener("click", closeSidebar);
+}
