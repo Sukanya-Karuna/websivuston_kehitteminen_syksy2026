@@ -1,7 +1,5 @@
 
-/* =========================================
-   GLOBAL RESET
-========================================= */
+/*  GLOBAL RESET */
 
 * {
     margin: 0;
@@ -28,9 +26,7 @@ body {
 }
 
 
-/* =========================================
-   MAIN GRID LAYOUT
-========================================= */
+/*  MAIN GRID LAYOUT */
 
 .grid-container {
     display: grid;
@@ -46,9 +42,7 @@ body {
 }
 
 
-/* =========================================
-   HEADER
-========================================= */
+/*  HEADER */
 
 .header {
     grid-area: header;
@@ -82,9 +76,7 @@ body {
 }
 
 
-/* =========================================
-   MAIN CONTENT
-========================================= */
+/*  MAIN CONTENT */
 
 .main-container {
     grid-area: main;
@@ -113,9 +105,7 @@ body {
 }
 
 
-/* =========================================
-   PAGE TITLES
-========================================= */
+/*  PAGE TITLES */
 
 .main-title {
     display: flex;
@@ -138,9 +128,7 @@ body {
 }
 
 
-/* =========================================
-   ADD SUPPLIER BUTTON
-========================================= */
+/*  ADD SUPPLIER BUTTON */
 
 .btn-success {
     display: inline-flex;
@@ -168,9 +156,7 @@ body {
 }
 
 
-/* =========================================
-   SUPPLIER CATEGORY CARDS
-========================================= */
+/*  SUPPLIER CATEGORY CARDS */
 
 .main-cards {
     display: grid;
@@ -192,7 +178,7 @@ body {
 
     color: white;
 
-    background: linear-gradient(145deg, #123e75, #071e43);
+    background: linear-gradient(145deg, #085fc9e0, #071e43);
 
     border: 1px solid rgba(105,190,255,0.2);
     border-radius: 16px;
@@ -208,9 +194,9 @@ body {
 .card.active {
     transform: translateY(-5px);
 
-    background: linear-gradient(145deg, #1266b4, #07336d);
+    background: linear-gradient(145deg, #6990b4, #07336d);
 
-    border-color: #46baff;
+    border-color: #f2f9fd;
 
     box-shadow: 0 12px 25px rgba(0,0,0,0.35);
 }
@@ -231,9 +217,7 @@ body {
 }
 
 
-/* =========================================
-   SUPPLIER CATEGORY SECTIONS
-========================================= */
+/*  SUPPLIER CATEGORY SECTIONS */
 
 .supplier-section,
 #suppliersSection {
@@ -266,9 +250,7 @@ body {
 }
 
 
-/* =========================================
-   SUPPLIER TABLES
-========================================= */
+/*  SUPPLIER TABLES */
 
 .table-responsive {
     display: block;
@@ -341,9 +323,7 @@ body {
 }
 
 
-/* =========================================
-   TOTAL SUPPLIERS CARD
-========================================= */
+/*  TOTAL SUPPLIERS CARD */
 
 .cardtotal {
     display: flex;
@@ -376,23 +356,22 @@ body {
     box-shadow: 0 12px 25px rgba(0,0,0,0.4);
 }
 
-.cardtotal h3 {
+.cardtotal h2 {
     margin: 0;
     color: white;
     font-size: 19px;
 }
 
-.cardtotal h1 {
+.cardtotal h3 {
     margin-top: 10px;
 
     color: #70d2ff;
-    font-size: 35px;
+    font-size: 19px;
+    align-self: center;
 }
 
 
-/* =========================================
-   SEARCH BOX
-========================================= */
+/* SEARCH BOX */
 
 .search-box {
     display: flex;
@@ -437,9 +416,7 @@ body {
 }
 
 
-/* =========================================
-   ADD NEW SUPPLIER FORM
-========================================= */
+/* ADD NEW SUPPLIER FORM */
 
 #addSupplier {
     display: block;
@@ -541,9 +518,7 @@ body {
 }
 
 
-/* =========================================
-   HORIZONTAL DIVIDER
-========================================= */
+/* HORIZONTAL DIVIDER */
 
 .main-container hr {
     margin: 30px 0;
@@ -553,9 +528,7 @@ body {
 }
 
 
-/* =========================================
-   TABLET RESPONSIVENESS
-========================================= */
+/* TABLET RESPONSIVENESS */
 
 @media screen and (max-width: 1200px) {
 
@@ -566,9 +539,7 @@ body {
 }
 
 
-/* =========================================
-   MOBILE SIDEBAR AND MAIN LAYOUT
-========================================= */
+/* MOBILE SIDEBAR AND MAIN LAYOUT */
 
 @media screen and (max-width: 992px) {
 
@@ -634,9 +605,7 @@ body {
 }
 
 
-/* =========================================
-   SMALL TABLETS
-========================================= */
+/*  SMALL TABLETS */
 
 @media screen and (max-width: 768px) {
 
@@ -679,9 +648,7 @@ body {
 }
 
 
-/* =========================================
-   MOBILE RESPONSIVENESS
-========================================= */
+/*  MOBILE RESPONSIVENESS */
 
 @media screen and (max-width: 600px) {
 
@@ -735,7 +702,7 @@ body {
 
     .supplier-section h4,
     .supplier-section h5,
-    #suppliersSection h5 {
+    #suppliersSection h2 {
         font-size: 18px;
     }
 
@@ -795,9 +762,7 @@ body {
 }
 
 
-/* =========================================
-   EXTRA SMALL MOBILE DEVICES
-========================================= */
+/*  EXTRA SMALL MOBILE DEVICES */
 
 @media screen and (max-width: 376px) {
 

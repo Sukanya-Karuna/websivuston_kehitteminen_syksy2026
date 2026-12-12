@@ -250,8 +250,7 @@ body {
 }
 
 
-/* CARD NUMBERS AND COLORS
-========================================= */
+/* CARD NUMBERS AND COLORS */
 
 .text-blue {
     color: #36baff;
@@ -278,9 +277,7 @@ body {
 }
 
 
-/* =========================================
-   LINKS
-========================================= */
+/*  LINKS */
 
 a {
     color: white;
@@ -288,9 +285,7 @@ a {
 }
 
 
-/* =========================================
-   TABLE STYLES
-========================================= */
+/*  TABLE STYLES */
 
 table {
     width: 100%;
@@ -312,9 +307,7 @@ tr {
 }
 
 
-/* =========================================
-   SELECT
-========================================= */
+/*  SELECT*/
 
 select {
     width: 250px;
@@ -333,9 +326,7 @@ select {
 }
 
 
-/* =========================================
-   TABLET RESPONSIVENESS
-========================================= */
+/* TABLET RESPONSIVENESS */
 
 @media screen and (max-width: 1200px) {
 
@@ -346,9 +337,7 @@ select {
 }
 
 
-/* =========================================
-   SMALL LAPTOP / TABLET
-========================================= */
+/*  SMALL LAPTOP / TABLET */
 
 @media screen and (max-width: 992px) {
 
@@ -418,9 +407,7 @@ select {
 }
 
 
-/* =========================================
-   MOBILE RESPONSIVENESS
-========================================= */
+/* MOBILE  */
 
 @media screen and (max-width: 760px) {
 
@@ -546,9 +533,7 @@ select {
 }
 
 
-/* =========================================
-   EXTRA SMALL MOBILE PHONES
-========================================= */
+/* EXTRA SMALL MOBILE PHONES */
 
 @media screen and (max-width: 376px) {
 
