@@ -771,7 +771,7 @@ body {
     }
 
     .header-left {
-        display: none;
+        display: block;
     }
 
     .header h1 {
