@@ -166,10 +166,12 @@ display: inline;
 
 .product-card .card-body {
     padding: 5px;
+   
 }
 
 .product-card .card-title {
     font-weight: bold;
+    font-size: 18px;
 }
 .product-card .card-text {
     font-weight: normal;

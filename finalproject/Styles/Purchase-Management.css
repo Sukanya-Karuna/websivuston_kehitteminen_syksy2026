@@ -1,7 +1,5 @@
 
-/* =========================================
-   GLOBAL RESET
-========================================= */
+/* GLOBAL RESET */
 
 * {
     margin: 0;
@@ -34,9 +32,7 @@ body {
 }
 
 
-/* =========================================
-   MAIN GRID LAYOUT
-========================================= */
+/* MAIN GRID LAYOUT */
 
 .grid-container {
     display: grid;
@@ -56,9 +52,7 @@ body {
 }
 
 
-/* =========================================
-   HEADER
-========================================= */
+/*  HEADER */
 
 .header {
     grid-area: header;
@@ -101,9 +95,7 @@ body {
 }
 
 
-/* =========================================
-   SEARCH BOX
-========================================= */
+/* SEARCH BOX */
 
 .search-box {
     display: flex;
@@ -137,9 +129,7 @@ body {
 }
 
 
-/* =========================================
-   MAIN CONTENT
-========================================= */
+/* MAIN CONTENT */
 
 .main-container {
     grid-area: main;
@@ -167,9 +157,7 @@ body {
 }
 
 
-/* =========================================
-   PAGE TITLE
-========================================= */
+/* PAGE TITLE */
 
 .main-title {
     display: flex;
@@ -186,9 +174,7 @@ body {
 }
 
 
-/* =========================================
-   DASHBOARD CARDS
-========================================= */
+/*  DASHBOARD CARDS */
 
 .main-cards {
     display: grid;
@@ -204,9 +190,7 @@ body {
 }
 
 
-/* =========================================
-   INDIVIDUAL CARD
-========================================= */
+/* INDIVIDUAL CARD */
 
 .card {
     display: flex;
@@ -240,9 +224,7 @@ body {
 }
 
 
-/* =========================================
-   CARD INNER CONTENT
-========================================= */
+/*  CARD INNER CONTENT */
 
 .card-inner {
     display: flex;
@@ -254,12 +236,12 @@ body {
     width: 100%;
 }
 
-.card-inner h3 {
+.card-inner h2 {
     margin: 0;
 
     color: white;
 
-    font-size: 17px;
+    font-size: 20px;
     font-weight: bold;
 }
 
@@ -268,8 +250,7 @@ body {
 }
 
 
-/* =========================================
-   CARD NUMBERS AND COLORS
+/* CARD NUMBERS AND COLORS
 ========================================= */
 
 .text-blue {
